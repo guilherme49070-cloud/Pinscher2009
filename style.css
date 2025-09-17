@@ -1,0 +1,63 @@
+:root {
+    --azul-escuro: #1f1f2e;
+    --azul-hover: #272737;
+    --azul-medio: #2a2c41;
+    --azul-borda: #475161;
+    --amarelo: #ffcc00;
+}
+*{margin: 0; padding: 0;}
+body{
+    overflow-x: hidden;
+}
+
+#tudo{
+    background-color: var(--azul-medio);
+    min-height: 100vh; width: 100vw;
+}
+
+header{
+    height: 14vh; width: 100vw;
+    background-color: var(--azul-escuro);
+    border-bottom: 1px solid var(--azul-borda);
+}
+
+#brand{
+    color: var(--amarelo);
+    font-weight: bold;
+    font-size: 2.5rem;
+    pointer-events: none; 
+}
+
+#botao{
+    height: 8vh;
+    display: flex;
+    align-items: center;
+    margin-left: -20px;
+    padding-left: 1.5rem; padding-right: 1.5rem;
+    background-color: var(--amarelo);
+}
+
+#botao:hover{
+    background-color: #caa100;
+}
+
+main{
+    min-height: 76vh; width: 100vw;
+}
+#principal{
+    background-color: var(--azul-medio);
+    border-left: 1px solid var(--azul-borda); border-right: 1px solid var(--azul-borda);
+}
+
+p{
+    color: white;
+    text-align: center;
+}
+
+footer{
+    background-color: var(--azul-escuro);
+    height: 10vh;
+    border-top: 1px solid var(--azul-borda);
+    color: white;
+    box-sizing: border-box;
+}
